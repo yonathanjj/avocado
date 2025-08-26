@@ -1,0 +1,149 @@
+<!-- partials/navbar.html -->
+
+<!-- CSS for the Navbar -->
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap');
+
+  .cool-nav {
+      position: fixed; top: 0; left: 0;
+      width: 100%; z-index: 1000;
+      padding: 20px 0;
+      transition: background-color 0.3s ease, box-shadow 0.3s ease;
+  }
+  .cool-nav.scrolled {
+      background-color: rgba(255, 255, 255, 0.9);
+      backdrop-filter: blur(10px);
+      box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+  }
+
+  .nav-container {
+      /* --- CHANGE: Increased max-width for a wider layout --- */
+      max-width: 1600px;
+      margin: 0 auto;
+      padding: 0 40px; /* Increased padding for more breathing room */
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+  }
+
+  .nav-logo-cool a {
+      font-family: 'Inter', sans-serif; font-size: 24px; font-weight: 600;
+      color: #111827; text-decoration: none;
+      transition: color 0.3s ease;
+  }
+  .cool-nav.scrolled .nav-logo-cool a { color: #111827; }
+
+  .nav-links-cool { display: flex; gap: 40px; }
+  .nav-links-cool a {
+      font-family: 'Inter', sans-serif; font-size: 16px; font-weight: 500;
+      color: #374151; text-decoration: none; position: relative; padding-bottom: 5px;
+      transition: color 0.3s ease;
+  }
+  .cool-nav.scrolled .nav-links-cool a { color: #111827; }
+
+  .nav-links-cool a::after {
+      content: ''; position: absolute; bottom: 0; left: 0;
+      width: 0; height: 2px; background-color: #16a34a;
+      transition: width 0.3s ease;
+  }
+  .nav-links-cool a:hover::after { width: 100%; }
+
+  .nav-contact-btn {
+      font-family: 'Inter', sans-serif; font-size: 16px; font-weight: 500;
+      color: #fff; background-color: #16a34a; /* Green Button */
+      padding: 10px 20px; border-radius: 6px; text-decoration: none;
+      transition: background-color 0.3s ease;
+  }
+  .nav-contact-btn:hover { background-color: #15803d; }
+
+  /* Mobile Menu Styles */
+  .mobile-menu-toggle { display: none; cursor: pointer; z-index: 1002; }
+  .mobile-menu-toggle .bar {
+      width: 25px; height: 2px; background-color: #111827;
+      margin: 5px 0; transition: all 0.4s ease-in-out;
+  }
+  .mobile-menu-toggle.active .bar1 { transform: rotate(-45deg) translate(-5px, 6px); }
+  .mobile-menu-toggle.active .bar2 { opacity: 0; }
+  .mobile-menu-toggle.active .bar3 { transform: rotate(45deg) translate(-5px, -6px); }
+
+  .mobile-nav-overlay {
+      position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+      background-color: rgba(255, 255, 255, 0.98);
+      backdrop-filter: blur(10px);
+      z-index: 1001;
+      display: flex; flex-direction: column; justify-content: center; align-items: center;
+      opacity: 0; visibility: hidden; transition: all 0.4s ease;
+  }
+  .mobile-nav-overlay.active { opacity: 1; visibility: visible; }
+  .mobile-nav-overlay a {
+      font-size: 24px; color: #111827; margin: 20px 0; text-decoration: none;
+      opacity: 0; transform: translateY(20px);
+  }
+
+  @media (max-width: 768px) {
+      .nav-links-cool, .nav-contact-btn { display: none; }
+      .mobile-menu-toggle { display: block; }
+      .nav-container { padding: 0 20px; } /* Revert padding for mobile */
+  }
+</style>
+
+<!-- HTML for the Navbar -->
+<nav class="cool-nav">
+  <div class="nav-container">
+    <div class="nav-logo-cool">
+      <a href="/">Veridia</a>
+    </div>
+    <div class="nav-links-cool">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="sustanability.html">Sustainability</a>
+    </div>
+    <a href="contact.html" class="nav-contact-btn">Contact</a>
+
+    <div class="mobile-menu-toggle">
+      <div class="bar bar1"></div>
+      <div class="bar bar2"></div>
+      <div class="bar bar3"></div>
+    </div>
+  </div>
+</nav>
+
+<div class="mobile-nav-overlay">
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="sustanability.html">Sustainability</a>
+  <a href="contact.html">Contact</a>
+</div>
+
+<!-- JS for Scroll & Mobile Menu -->
+<script>
+  const nav = document.querySelector('.cool-nav');
+  const toggle = document.querySelector('.mobile-menu-toggle');
+  const overlay = document.querySelector('.mobile-nav-overlay');
+  const overlayLinks = overlay.querySelectorAll('a');
+
+  if (nav) {
+      window.addEventListener('scroll', () => {
+          nav.classList.toggle('scrolled', window.scrollY > 10);
+      });
+  }
+
+  if (toggle && overlay) {
+      toggle.addEventListener('click', () => {
+          toggle.classList.toggle('active');
+          overlay.classList.toggle('active');
+
+          if (overlay.classList.contains('active')) {
+              gsap.to(overlayLinks, {
+                  opacity: 1,
+                  y: 0,
+                  stagger: 0.1,
+                  delay: 0.2,
+                  ease: "power3.out"
+              });
+          } else {
+               gsap.to(overlayLinks, { opacity: 0, y: 20 });
+          }
+      });
+  }
+</script>

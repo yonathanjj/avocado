@@ -1,0 +1,121 @@
+/* --- Basic Setup & Variables --- */
+:root {
+    --font-primary: 'Anek Latin', sans-serif;
+    --color-dark: #2d2d2d;
+    --color-light-bg: #f8f7f5;
+    --color-white: #ffffff;
+    --color-text: #505050;
+    --color-border: #e0e0e0;
+    --color-accent: #3b5d50; /* A deep, natural green */
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+body {
+    font-family: var(--font-primary);
+    background-color: var(--color-light-bg);
+    color: var(--color-dark);
+    line-height: 1.7;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+.container { max-width: 1200px; margin: 0 auto; padding: 0 40px; }
+h1, h2, h3 { font-weight: 600; line-height: 1.3; color: var(--color-dark); }
+p { color: var(--color-text); }
+
+/* --- Page Header (New) --- */
+.page-header {
+    text-align: center;
+    padding: 100px 0 80px;
+}
+.page-header h1 { font-size: clamp(2.5rem, 6vw, 4rem); margin-bottom: 15px; }
+.page-header p { font-size: 1.1rem; max-width: 600px; margin: 0 auto; }
+
+/* --- Contact Hub --- */
+.contact-hub { padding-bottom: 100px; }
+.contact-grid { display: grid; grid-template-columns: 1fr 1.5fr; gap: 60px; align-items: flex-start; }
+
+/* --- Contact Info Blocks (New) --- */
+.contact-info { display: flex; flex-direction: column; gap: 30px; }
+.info-block {
+    background-color: var(--color-white);
+    padding: 30px;
+    border: 1px solid var(--color-border);
+    border-radius: 8px;
+}
+.info-icon {
+    width: 48px; height: 48px;
+    background-color: var(--color-light-bg);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 20px;
+    color: var(--color-accent);
+}
+.info-block h3 { font-size: 1.3rem; margin-bottom: 5px; }
+.info-block a { color: var(--color-accent); text-decoration: none; font-weight: 600; }
+.info-block a:hover { text-decoration: underline; }
+
+/* --- Contact Form Card (New) --- */
+.contact-form-card {
+    background-color: var(--color-white);
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.05);
+}
+.contact-form-card h2 { font-size: 1.8rem; margin-bottom: 25px; }
+.form-group { margin-bottom: 20px; }
+.form-group label { display: block; margin-bottom: 8px; font-weight: 500; font-size: 0.9rem; }
+.form-group input, .form-group select, .form-group textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid var(--color-border);
+    border-radius: 6px;
+    font-family: var(--font-primary);
+    font-size: 1rem;
+    background-color: var(--color-light-bg);
+    transition: all 0.2s ease-in-out;
+}
+.form-group input:focus, .form-group select:focus, .form-group textarea:focus {
+    outline: none;
+    border-color: var(--color-accent);
+    box-shadow: 0 0 0 3px rgba(59, 93, 80, 0.15);
+    background-color: var(--color-white);
+}
+.btn { background-color: var(--color-accent); color: var(--color-white); border: none; padding: 16px 30px; font-size: 1rem; font-weight: 600; border-radius: 6px; cursor: pointer; transition: background-color 0.3s ease; width: 100%; }
+.btn:hover { background-color: #314d43; }
+
+/* --- Map Section --- */
+.map-section { padding: 0; }
+.map-section iframe { width: 100%; height: 450px; display: block; }
+
+/* --- FAQ Section (Refined) --- */
+.faq-section { padding: 100px 0; }
+.faq-section h2 { text-align: center; font-size: 2.5rem; margin-bottom: 50px; }
+.faq-accordion { max-width: 850px; margin: 0 auto; }
+.faq-item { border-bottom: 1px solid var(--color-border); }
+.faq-question { width: 100%; background: none; border: none; text-align: left; padding: 25px 10px; font-size: 1.2rem; font-weight: 500; cursor: pointer; display: flex; justify-content: space-between; align-items: center; transition: background-color 0.2s ease; }
+.faq-item:first-child { border-top: 1px solid var(--color-border); }
+.faq-question:hover { background-color: rgba(0,0,0,0.02); }
+.faq-icon { font-size: 1.8rem; font-weight: 400; transition: transform 0.3s cubic-bezier(0.25, 1, 0.5, 1); }
+.faq-answer { max-height: 0; overflow: hidden; transition: max-height 0.4s ease-in-out; }
+.faq-answer p { padding: 0 10px 25px 10px; }
+
+/* Active state for FAQ item */
+.faq-item.active .faq-icon { transform: rotate(45deg); }
+.faq-item.active .faq-answer { max-height: 300px; }
+
+/* --- Responsive Design --- */
+@media (max-width: 900px) {
+    .contact-grid { grid-template-columns: 1fr; gap: 40px; }
+}
+@media (max-width: 768px) {
+    .container { padding: 0 20px; }
+    .page-header { padding: 80px 0 60px; }
+    .contact-hub, .faq-section { padding: 60px 0; }
+}

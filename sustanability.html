@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Climate Strategy - Sustainability</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anek+Latin:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/sustainability.css">
+</head>
+<body>
+<header id="navbar-placeholder"></header>
+
+<main>
+
+  <section class="hero">
+    <div class="hero-background">
+      <img src="assets/img/1.jpg" alt="Vast snowy mountain landscape">
+    </div>
+    <div class="hero-content">
+      <h1>The Climate Crisis Is Our Business</h1>
+    </div>
+    <div class="scroll-indicator">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 5V19M12 19L19 12M12 19L5 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </div>
+  </section>
+
+  <section class="intro-text">
+    <div class="container text-container">
+      <p>The climate crisis is an existential threat, and every part of Patagonia’s business is implicated. We must radically reduce carbon emissions by switching to renewable energy, investing in regenerative organic agriculture, and building more durable products. We must also double down on our work to help communities get off fossil fuels and protect nature, the original climate solution. And we must demand nothing short of systemic change from government and industry. The fight is on every front.</p>
+    </div>
+  </section>
+
+  <section class="ghg-section">
+    <div class="container">
+      <div class="text-container">
+        <h2>Carbon Neutral Is Not Enough</h2>
+        <p>Purchasing offsets to get to carbon neutral doesn’t erase the carbon footprint we create and won’t save us in the long run. If our goal was to cut emissions from our owned and operated stores, offices and distribution centers, we’d be good. But the bulk of our emissions—95%—comes from our supply chain and materials manufacturing. We take responsibility for all of it.</p>
+      </div>
+
+      <h3>Fiscal Year 2024 Greenhouse Gas Emissions (GHG)</h3>
+      <p class="subtitle">(May 1, 2023 to April 30, 2024)</p>
+
+      <div class="chart-container">
+        <div class="chart-wrapper">
+          <canvas id="ghgDonutChart"></canvas>
+          <div class="chart-total">
+            <strong>Total Emissions: 178,436 MT CO₂e</strong>
+            <span>Measured in Metric Tons of Carbon Dioxide Equivalent (CO₂e)</span>
+          </div>
+        </div>
+        <div class="chart-legend">
+          <div class="legend-item"><span class="dot" style="background-color: #55C6A9;"></span><div>Scope 1: Direct Emissions – Owned and Operated <br><strong>1,364 MT CO₂e</strong></div></div>
+          <div class="legend-item"><span class="dot" style="background-color: #2D68A8;"></span><div>Scope 2: Market-Based – Owned and Operated <br><strong>117 MT CO₂e*</strong></div></div>
+          <div class="legend-item"><span class="dot" style="background-color: #F0C65A;"></span><div>Scope 3: Employee Travel <br><strong>670 MT CO₂e</strong></div></div>
+          <div class="legend-item"><span class="dot" style="background-color: #C8BFE5;"></span><div>Scope 3: Transportation <br><strong>13,043 MT CO₂e</strong></div></div>
+          <div class="legend-item"><span class="dot" style="background-color: #EA6A78;"></span><div>Scope 3: Purchased Goods and Services <br><strong>163,242 MT CO₂e</strong></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="accountability-section">
+    <div class="container text-container">
+      <h2>How We Hold Ourselves Accountable</h2>
+      <p>We have set ambitious goals across our company and our network of partners in alignment with a set of standards provided by the Science Based Target initiative (SBTi). SBTi has a robust target-setting and validation process that our company underwent giving us confidence that our goals align with the latest science and the 2015 Paris Agreement’s commitment to limit warming to 1.5 degrees Celsius.</p>
+
+      <h4>Here is what we signed up for:</h4>
+
+      <strong>Near-Term – FY2030</strong>
+      <ul>
+        <li>Reduce absolute Scope 1 and Scope 2 GHG emissions 80% by FY2030 from a FY2017 base year.</li>
+        <li>Reduce absolute Scope 3 GHG emissions from purchased goods and services, upstream transportation and distribution, business travel and downstream transportation and distribution 55% by FY2030 from a FY2017 base year.</li>
+      </ul>
+
+      <strong>Long-Term – FY2040</strong>
+      <ul>
+        <li>Reduce absolute Scope 1, 2, and 3 GHG emissions 90% by FY2040 from a FY2017 base year.</li>
+        <li>Commit to reach net-zero GHG emissions across the value chain by FY2040 from a FY2017 base year.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="ways-section">
+    <div class="container">
+      <div class="text-container">
+        <h2>The Ways We Cut Our Carbon</h2>
+        <p>From petroleum-based polyester threads woven on fossil fuel-powered machines, to chemical waterproofing treatments and shipping clothes in 100% recycled, GRS-certified polybags, we’re enmeshed in carbon emissions. Here are some of the ways we’re reducing our footprint.</p>
+      </div>
+      <div class="card-grid">
+        <div class="action-card" data-modal-target="modal-1">
+          <img src="assets/img/h8.png" alt="Rubber being tapped from a tree">
+          <div class="card-content">
+            <h3>Get virgin oil out of our clothes</h3>
+            <button class="btn-card">Our Materials</button>
+          </div>
+        </div>
+        <div class="action-card" data-modal-target="modal-2">
+          <img src="assets/img/h7.png" alt="Woman analyzing financial documents">
+          <div class="card-content">
+            <h3>Make products based on Profit & Loss</h3>
+            <button class="btn-card">Our Metrics</button>
+          </div>
+        </div>
+        <div class="action-card" data-modal-target="modal-3">
+          <img src="assets/img/1.jpg" alt="Recycling facility processing fabric">
+          <div class="card-content">
+            <h3>Clean up every part of our business</h3>
+            <button class="btn-card">Our Supply Chain</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="beyond-section">
+    <div class="container">
+      <div class="text-container">
+        <h2>Beyond Our Business</h2>
+        <p>Transforming how we do business is a crucial lever, but the climate crisis demands much more. We support community-led efforts to go fossil-fuel-free and protect nature. We will also use any power and influence we have to meet climate change with systems change.</p>
+      </div>
+      <div class="card-grid">
+        <div class="action-card" data-modal-target="modal-1">
+          <img src="assets/img/2.jpg" alt="Hands holding rich soil">
+          <div class="card-content">
+            <h3>Protect nature to reduce climate change</h3>
+            <button class="btn-card">Conservation and Restoration</button>
+          </div>
+        </div>
+        <div class="action-card" data-modal-target="modal-2">
+          <img src="assets/img/pr2.png" alt="Person working on solar panels">
+          <div class="card-content">
+            <h3>Support a just transition to renewables</h3>
+            <button class="btn-card">Clean Energy</button>
+          </div>
+        </div>
+        <div class="action-card" data-modal-target="modal-3">
+          <img src="assets/img/h8.png" alt="Crowd of people at a climate protest">
+          <div class="card-content">
+            <h3>Strengthen the movement to save our home planet</h3>
+            <button class="btn-card">Our Activism Toolkit</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- MODALS SECTION -->
+<div class="modal-overlay" id="modal-1">
+  <div class="modal-content">
+    <button class="close-modal">&times;</button>
+    <img src="https://images.unsplash.com/photo-1599663953488-323212414764?q=80&w=2787&auto=format&fit=crop" alt="Rubber being tapped from a tree">
+    <h2>Our Materials Strategy</h2>
+    <p>This is where the full article content would go. Our approach focuses on sourcing low-impact materials, prioritizing recycled and regenerative inputs to minimize our dependency on virgin resources and reduce the carbon footprint of each product.</p>
+  </div>
+</div>
+<div class="modal-overlay" id="modal-2">
+  <div class="modal-content">
+    <button class="close-modal">&times;</button>
+    <img src="https://images.unsplash.com/photo-1542882294-299c87242b7e?q=80&w=2787&auto=format&fit=crop" alt="Woman analyzing financial documents">
+    <h2>Environmental Profit & Loss</h2>
+    <p>We use an Environmental Profit & Loss (EP&L) accounting method to measure and value our environmental impact across the entire supply chain. This allows us to make smarter, more sustainable business decisions.</p>
+  </div>
+</div>
+<div class="modal-overlay" id="modal-3">
+  <div class="modal-content">
+    <button class="close-modal">&times;</button>
+    <img src="https://images.unsplash.com/photo-1628135344320-a6164afe1e58?q=80&w=2862&auto=format&fit=crop" alt="Recycling facility processing fabric">
+    <h2>Supply Chain Decarbonization</h2>
+    <p>Since the majority of our emissions come from the supply chain, we partner with our suppliers to help them transition to renewable energy, improve energy efficiency, and adopt innovative, lower-carbon manufacturing processes.</p>
+  </div>
+</div>
+<footer id="footer-placeholder"></footer>
+
+<!-- JS Libraries -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="assets/js/sustainability.js"></script>
+<script src="assets/js/loader.js"></script>
+
+
+</body>
+</html>

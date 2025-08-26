@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Patagonia - Our Footprint</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anek+Latin:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/about.css">
+</head>
+<body>
+<header id="navbar-placeholder"></header>
+
+<main>
+    <section class="hero">
+        <div class="hero-background">
+            <video playsinline autoplay muted loop poster="assets/img/1.jpg">
+                <source src="https://player.vimeo.com/progressive_redirect/playback/754026330/rendition/1080p/file.mp4?loc=external&signature=5f2066d741517f8a848c26372132d43105581e289761f103527b14732626e2a2" type="video/mp4">
+            </video>
+        </div>
+        <div class="hero-content">
+            <h1>Everything we make has an impact on the planet.</h1>
+            <button class="btn btn-light">Learn More</button>
+        </div>
+    </section>
+
+    <section class="change-section">
+        <div class="container">
+            <h2 class="section-title">How We're Making Change</h2>
+            <div class="grid-3">
+                <div class="change-card">
+                    <img src="https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?q=80&w=2940&auto=format&fit=crop" alt="River delta from above">
+                    <h3>Materials and Environmental Programs</h3>
+                    <p>We’ve built robust environmental and animal welfare responsibility programs to guide how we make our materials and products.</p>
+                    <button class="btn btn-dark">Learn More</button>
+                </div>
+                <div class="change-card">
+                    <img src="assets/img/h8.png" alt="Woman working in a factory">
+                    <h3>Social Responsibility Programs</h3>
+                    <p>What we're doing to ensure that our products are produced under safe, fair, legal and humane working conditions.</p>
+                    <button class="btn btn-dark">Learn More</button>
+                </div>
+                <div class="change-card">
+                    <img src="assets/img/h7.png" alt="Topographical map of Asia">
+                    <h3>Where We Do Business</h3>
+                    <p>We share information about our owned facilities and our suppliers across the supply chain, so you know where and how the clothes you buy are made.</p>
+                    <button class="btn btn-dark">Learn More</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="progress-section">
+        <div class="container">
+            <h2 class="section-title">Our Progress This Season</h2>
+            <div class="progress-grid">
+                <div class="progress-card column-left">
+                    <div class="progress-item" style="background-image: url('assets/img/pr2.png');">
+                        <p>From Spring 2025 and onward, 100% of our new styles are made without intentionally added PFAS.</p>
+                    </div>
+                    <div class="progress-item" style="background-image: url('assets/img/1.jpg');">
+                        <p>100% of the virgin down we source is traceable from parent farm to final fiber processing facility.</p>
+                    </div>
+                </div>
+                <div class="progress-card column-right">
+                    <div class="progress-item" style="background-image: url('assets/img/2.jpg');">
+                        <p>More than 90% of the products in our line are made in a Fair Trade Certified™ factory. 85,000+ workers benefit from Patagonia's participation in the Fair Trade program.</p>
+                    </div>
+                    <div class="progress-item solid-accent">
+                        <p>Preferred materials, including recycled inputs, make up 86% of our Fall 2025 line by weight—and are used across 99% of our products.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="films-section">
+        <div class="container">
+            <h2 class="section-title">Related Films</h2>
+            <div class="grid-3">
+                <div class="film-card">
+                    <img src="assets/img/2.jpg" alt="Chair piled high with clothes">
+                    <h3>Why Plastics?</h3>
+                    <p>The clothing industry has a plastic problem. To create change, it's going to take action at all levels.</p>
+                    <div class="film-buttons">
+                        <button class="btn btn-outline" data-modal-target="film-modal-plastics">Watch</button>
+                        <button class="btn btn-outline">Learn More</button>
+                    </div>
+                </div>
+                <div class="film-card">
+                    <img src="assets/img/1.jpg" alt="Landfill with birds flying overhead">
+                    <h3>Why Recycled?</h3>
+                    <p>Extracting and processing virgin materials accelerates the climate crisis. We're moving toward 100% renewable and recycled raw materials.</p>
+                    <div class="film-buttons">
+                        <button class="btn btn-outline" data-modal-target="film-modal-recycled">Watch</button>
+                        <button class="btn btn-outline">Learn More</button>
+                    </div>
+                </div>
+                <div class="film-card">
+                    <img src="assets/img/pr2.png" alt="Large garment factory interior">
+                    <h3>Why Fair Trade?</h3>
+                    <p>Joining the Fair Trade movement is the first step on the path toward ensuring living wages in our supply chain.</p>
+                    <div class="film-buttons">
+                        <button class="btn btn-outline" data-modal-target="film-modal-fairtrade">Watch</button>
+                        <button class="btn btn-outline">Learn More</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="stories-section">
+        <div class="container">
+            <div class="stories-header">
+                <h2 class="section-title">Supply Chain Stories</h2>
+                <span>111 Items</span>
+            </div>
+            <div class="stories-carousel-wrapper">
+                <div class="stories-carousel">
+                    <div class="story-card" data-modal-target="story-modal-1">
+                        <img src="https://images.unsplash.com/photo-1593113598332-cd288d649433?q=80&w=2940&auto=format&fit=crop" alt="Person working on fabric at a large table">
+                        <div class="story-content">
+                            <h4>Quality Is an Environmental Issue</h4>
+                            <p>Patagonia</p>
+                            <span>5 min Read</span>
+                        </div>
+                    </div>
+                    <div class="story-card" data-modal-target="story-modal-2">
+                        <img src="https://images.unsplash.com/photo-1501854140801-50d01698950b?q=80&w=2874&auto=format&fit=crop" alt="Lush green mountains and river valley">
+                        <div class="story-content">
+                            <h4>Where to Find Hope on Climate</h4>
+                            <p>Brad Wieners</p>
+                            <span>5 min Read</span>
+                        </div>
+                    </div>
+                    <div class="story-card video-story" data-modal-target="film-modal-plastics">
+                        <div class="story-image-bg">
+                            <img src="assets/img/h8.png" alt="Abstract art installation">
+                        </div>
+                        <div class="story-content">
+                            <h4>The Sh*thropocene</h4>
+                            <div class="story-meta">
+                                <button class="btn btn-outline-light">Watch</button>
+                                <span>46:13</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="story-card" data-modal-target="story-modal-1">
+                        <img src="assets/img/h7.png" alt="Underwater shot of seagrass">
+                        <div class="story-content">
+                            <h4>Toward an End to Microfiber Pollution</h4>
+                            <p>Vincent Stanley</p>
+                            <span>5 min Read</span>
+                        </div>
+                    </div>
+                    <div class="story-card" data-modal-target="story-modal-2">
+                        <img src="assets/img/1.jpg" alt="Looking up at a forest canopy">
+                        <div class="story-content">
+                            <h4>Our Carbon Footprint</h4>
+                            <p>Dr. Ayana Elizabeth Johnson</p>
+                            <span>11 min Read</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- NEW: Carousel Navigation Buttons -->
+            <div class="carousel-navigation">
+                <button class="carousel-btn prev">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
+                </button>
+                <button class="carousel-btn next">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <section class="climate-cta">
+        <div class="climate-background">
+            <img src="assets/img/2.jpg" alt="Cotton plant at sunset">
+        </div>
+        <div class="climate-content">
+            <h2>The Climate Crisis Is Our Business</h2>
+            <p>To radically reduce carbon emissions, Patagonia is transforming how we make our products. Our answer to climate change is systems change.</p>
+            <button class="btn btn-light">Learn More</button>
+        </div>
+    </section>
+</main>
+
+<!-- MODALS SECTION -->
+<div class="modal-overlay" id="film-modal-plastics"><div class="modal-content video-modal"><button class="close-modal">&times;</button><div class="video-container"><iframe src="https://www.youtube.com/embed/1LfcbT_p9a4" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div></div></div>
+<div class="modal-overlay" id="film-modal-recycled"><div class="modal-content video-modal"><button class="close-modal">&times;</button><div class="video-container"><iframe src="https://www.youtube.com/embed/2u3sSKyRa40" title="YouTube video player" frameborder="0" allowfullscreen></iframe></div></div></div>
+<div class="modal-overlay" id="film-modal-fairtrade"><div class="modal-content video-modal"><button class="close-modal">&times;</button><div class="video-container"><iframe src="https://www.youtube.com/embed/jJApLg2a-f8" title="YouTube video player" frameborder="0" allowfullscreen></iframe></div></div></div>
+<div class="modal-overlay" id="story-modal-1"><div class="modal-content story-modal"><button class="close-modal">&times;</button><img src="https://images.unsplash.com/photo-1593113598332-cd288d649433?q=80&w=2940&auto=format&fit=crop" alt="Person working on fabric at a large table"><h2>Quality Is an Environmental Issue</h2><p>This is where the full article content would go. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p></div></div>
+<div class="modal-overlay" id="story-modal-2"><div class="modal-content story-modal"><button class="close-modal">&times;</button><img src="https://images.unsplash.com/photo-1501854140801-50d01698950b?q=80&w=2874&auto=format&fit=crop" alt="Lush green mountains and river valley"><h2>Where to Find Hope on Climate</h2><p>This is where the full article content for 'Where to Find Hope on Climate' would be displayed.</p></div></div>
+
+<footer id="footer-placeholder"></footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="assets/js/about.js"></script>
+<script src="assets/js/loader.js"></script>
+
+
+</body>
+</html>
